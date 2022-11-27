@@ -1,1 +1,1 @@
-**_!bj_** - **Starts a blackjack game**
+**!bj** -Starts a blackjack game
